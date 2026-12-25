@@ -1,0 +1,11 @@
+#Question 1: Write a Python program that accepts one number and prints its multiplication table.
+def MultiplicationTable(No):
+    for i in range(1, 11):
+        print(No * i)
+
+def main():
+    No = int(input("Enter a number: "))
+    MultiplicationTable(No)
+
+if __name__ == "__main__":
+    main()
