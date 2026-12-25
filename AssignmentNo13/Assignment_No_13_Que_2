@@ -1,0 +1,15 @@
+#Question 2: Write a Python program that accepts the radius of a circle and prints its area.
+def CircleArea(Radius):
+    PI = 3.14
+    Area = PI*(Radius**2)
+    return Area
+
+def main():
+    Radius = float(input("Enter length: "))
+    
+
+    Ans = CircleArea(Radius)
+    print("Area of Circle:", Ans)
+
+if __name__ == "__main__":
+    main()
