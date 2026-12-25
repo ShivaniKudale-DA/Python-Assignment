@@ -1,0 +1,17 @@
+#Question 2: Write a Python program using ChkGreater() that accepts two numbers and prints the greater number.
+def ChkGreater(A, B):
+    if A > B:
+        print(A, "is greater")
+    elif B > A:
+        print(B, "is greater")
+    else:
+        print("Both numbers are equal")
+
+def main():
+    A = int(input("Enter first number: "))
+    B = int(input("Enter second number: "))
+    
+    ChkGreater(A, B)
+
+if __name__ == "__main__":
+    main()
