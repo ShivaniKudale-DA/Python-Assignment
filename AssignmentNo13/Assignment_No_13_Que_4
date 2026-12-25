@@ -1,0 +1,21 @@
+#Question 4: Write a Python program that accepts one number and prints its binary equivalent.
+def DecimalToBinary(No):
+    Binary = ""
+
+    if No == 0:
+        return "0"
+
+    while No > 0:
+        Remainder = No % 2
+        Binary = str(Remainder) + Binary
+        No = No // 2
+
+    return Binary
+
+def main():
+    Num = int(input("Enter a number: "))
+    Ans = DecimalToBinary(Num)
+    print("Binary equivalent:", Ans)
+
+if __name__ == "__main__":
+    main()
