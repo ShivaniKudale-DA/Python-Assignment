@@ -1,0 +1,12 @@
+#Question 3: Write a Python program that accepts one number and prints its square.
+def Square(No):
+    Ans = No **2
+    return Ans
+
+def main():
+    No = int(input("Enter a number: "))
+    Result = Square(No)
+    print("Square is:", Result)
+
+if __name__ == "__main__":
+    main()
