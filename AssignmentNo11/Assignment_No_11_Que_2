@@ -1,0 +1,21 @@
+#Question 2: Write a Python program that accepts one number and prints the count of digits in that number.
+def CountDigits(No):
+    Count = 0
+    
+
+    if No == 0:
+        return 1
+
+    while No > 0:
+        Count = Count + 1
+        No = No // 10
+
+    return Count
+
+def main():
+    No = int(input("Enter a number: "))
+    Result = CountDigits(No)
+    print("Count of digits:", Result)
+
+if __name__ == "__main__":
+    main()
