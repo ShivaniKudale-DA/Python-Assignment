@@ -1,0 +1,11 @@
+#Question 4: Write a Python program that accepts one number and prints the reverse of that number.
+def ReverseNumber(No):
+    return int(str(No)[::-1])
+
+def main():
+    No=123
+
+    print(ReverseNumber(No))
+
+if __name__=="__main__":
+    main()
