@@ -1,0 +1,12 @@
+#Question 3: Write a Python program that accepts one number and prints its cube of that number 
+def Cube(No):
+    Ans = No * No * No
+    return Ans
+
+def main():
+    No = int(input("Enter a number: "))
+    Result = Cube(No)
+    print("Cube is:", Result)
+
+if __name__ == "__main__":
+    main()
