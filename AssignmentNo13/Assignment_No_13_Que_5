@@ -1,0 +1,21 @@
+#Question 5: Write a Python program that accepts marks and displays the grade.
+def CheckGrade(Marks):
+    if Marks < 0 or Marks > 100:
+        return "Invalid Marks"
+    elif Marks >= 75:
+        return "Distinction"
+    elif Marks >= 60:
+        return "First Class"
+    elif Marks >= 50:
+        return "Second Class"
+    else:
+        return "Fail"
+
+def main():
+    Marks = float(input("Enter marks: "))
+
+    Ans = CheckGrade(Marks)
+    print("Grade:", Ans)
+
+if __name__ == "__main__":
+    main()
