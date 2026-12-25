@@ -1,0 +1,14 @@
+#Question 1: Write a Python program that accepts the length and width of a rectangle and prints its area.
+def RectangleArea(Length, Width):
+    Area = Length * Width
+    return Area
+
+def main():
+    Length = float(input("Enter length: "))
+    Width = float(input("Enter width: "))
+
+    Ans = RectangleArea(Length, Width)
+    print("Area of Rectangle:", Ans)
+
+if __name__ == "__main__":
+    main()
