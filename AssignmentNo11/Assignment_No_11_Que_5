@@ -1,0 +1,21 @@
+#Question 5: Write a Python program that accepts one number and checks whether it is a palindrome or not.
+def CheckPalindrome(No):
+    Original = str(No)
+    Rev = ""
+
+    for Digit in Original:
+        Rev = Digit + Rev
+
+    if Original == Rev:
+        print("Palindrome")
+    else:
+        print("Not Palindrome")
+
+
+def main():
+    No = int(input("Enter a number: "))
+    CheckPalindrome(No)
+
+
+if __name__ == "__main__":
+    main()
