@@ -1,0 +1,19 @@
+#Question 3: Write a Python program that accepts two numbers and prints addition, subtraction, multiplication, and division.
+def Arithmetic(A, B):
+    print("Addition:", A + B)
+    print("Subtraction:", A - B)
+    print("Multiplication:", A * B)
+
+    if B != 0:
+        print("Division:", A / B)
+    else:
+        print("Division by zero is not allowed")
+
+def main():
+    No1 = int(input("Enter first number: "))
+    No2 = int(input("Enter second number: "))
+
+    Arithmetic(No1, No2)
+
+if __name__ == "__main__":
+    main()
