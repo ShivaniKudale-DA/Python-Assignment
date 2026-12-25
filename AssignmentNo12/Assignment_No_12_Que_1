@@ -1,0 +1,13 @@
+#Question 1: Write a Python program that accepts one character and checks whether it is a vowel or consonant.
+def CheckVowel(Ch):
+    if Ch in 'aeiouAEIOU':
+        print("Vowel")
+    else:
+        print("Consonant")
+
+def main():
+    Char = input("Enter a character: ")
+    CheckVowel(Char)
+
+if __name__ == "__main__":
+    main()
