@@ -1,0 +1,14 @@
+#Question 7: Write a lambda function using filter() which accepts a list of strings and returns a list of strings having length greater than 5.
+
+Max_elem = lambda x : len(x)>5
+
+def main():
+    Data=["Python","Marvellous", "AIDS", "SQL" "Deep learning", "Artificial Intelligence"]
+    
+    Fdata=list(filter(Max_elem, Data))
+
+    print("Strings having length greater than 5:", Fdata)
+
+
+if __name__=="__main__":
+    main()
