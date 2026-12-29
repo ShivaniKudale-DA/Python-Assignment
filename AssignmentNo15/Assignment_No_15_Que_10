@@ -1,0 +1,16 @@
+#Question 10: Write a lambda function using filter() which accepts a list of numbers and returns the count of even numbers.
+
+Product = lambda x : x%2==0
+
+def main():
+    Data=list(range(1,10))
+    
+    Fdata=list(filter(Product, Data))
+
+    Count_num=len(Fdata)
+
+    print("Count of even numbers:", Count_num)
+
+
+if __name__=="__main__":
+    main()
