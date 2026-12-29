@@ -1,0 +1,13 @@
+#Que6. Write a lambda function which accepts one number and returns True if number is odd otherwise False.
+
+Odd_cond= lambda x : x%2!=0 
+
+def main():
+    No1=int(input("Enter first number :"))
+
+    Ans = Odd_cond(No1)
+
+    print("Is number odd? :", Ans)
+
+if __name__=="__main__":
+    main()
