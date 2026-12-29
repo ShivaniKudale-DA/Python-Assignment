@@ -1,0 +1,13 @@
+#Question 3: Write a lambda function using filter() which accepts a list of numbers and returns a list of odd numbers.
+Odd_num= lambda x : x%2!=0
+
+def main():
+    Data =list(range(1,20))
+
+    FData=list(filter(Odd_num, Data))
+
+    print("List of odd number is ", FData)
+    
+
+if __name__ == "__main__":
+    main()
