@@ -1,0 +1,13 @@
+#Que 2. Write a lambda function which accepts one number and returns cube of that number.
+
+Cube= lambda x:x**3
+
+def main():
+    No1=int(input("Enter one number :"))
+
+    Ans = Cube(No1)
+
+    print("Cube of that number :", Ans)
+
+if __name__=="__main__":
+    main()
