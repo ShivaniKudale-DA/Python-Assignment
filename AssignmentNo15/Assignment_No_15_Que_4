@@ -1,0 +1,14 @@
+#Question 4:Write a lambda function using reduce() which accepts a list of numbers and returns the addition of all elements.
+from functools import reduce
+Addition= lambda x,y: x+y
+
+def main():
+    Data =list(range(1,21))
+
+    RData=reduce(Addition, Data)
+
+    print("Addition of all elements is ", RData)
+    
+
+if __name__ == "__main__":
+    main()
