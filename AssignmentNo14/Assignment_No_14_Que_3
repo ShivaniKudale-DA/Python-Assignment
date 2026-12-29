@@ -1,0 +1,15 @@
+#Que3.  Write a lambda function which accepts two numbers and returns maximum number.
+
+Max_num= lambda x, y: x if x>y else y
+
+def main():
+    No1=int(input("Enter first number :"))
+
+    No2=int(input("Enter second number :"))
+
+    Ans = Max_num(No1, No2)
+
+    print("Maximum number :", Ans)
+
+if __name__=="__main__":
+    main()
