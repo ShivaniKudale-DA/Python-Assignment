@@ -1,0 +1,15 @@
+#Question 6:Write a lambda function using reduce() which accepts a list of numbers and returns the minimum element.
+from functools import reduce
+
+Min_num = lambda x,y : min(x,y)
+
+def main():
+    Data=[5,8,795,72,7,82,79,45]
+    
+    Rdata=reduce(Min_num, Data)
+
+    print("Minmum element is :", Rdata)
+
+
+if __name__=="__main__":
+    main()
