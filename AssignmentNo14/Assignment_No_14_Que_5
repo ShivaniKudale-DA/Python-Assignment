@@ -1,0 +1,13 @@
+#Que5.  Write a lambda function which accepts one number and returns True if number is even otherwise False.
+
+Even_cond= lambda x : x%2==0 
+
+def main():
+    No1=int(input("Enter first number :"))
+
+    Ans = Even_cond(No1)
+
+    print("Is number even? :", Ans)
+
+if __name__=="__main__":
+    main()
