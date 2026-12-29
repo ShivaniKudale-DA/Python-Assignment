@@ -1,0 +1,15 @@
+#Question 5:Write a lambda function using reduce() which accepts a list of numbers and returns the maximum element.
+from functools import reduce
+
+Max_num = lambda x,y : max(x,y)
+
+def main():
+    Data=[5,8,795,72,7,82,79,45]
+
+    Rdata=reduce(Max_num, Data)
+
+    print("Maximum element is :", Rdata)
+
+
+if __name__=="__main__":
+    main()
